@@ -16,7 +16,7 @@ int main() {
         "https://facebook.com",
         "https://twitter.com"};
     // Define bloom filter with 4 hash functions and 128 memory bits
-    CountingBloomFilter<4, 128> url_bloom_filter;
+    counting_bloom_filter<4, 128> url_bloom_filter;
     std::for_each(urls.begin(), urls.end(), [&url_bloom_filter](auto& item) {
         // Insert items into bloom filter
         url_bloom_filter.insert(item);
